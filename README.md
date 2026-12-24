@@ -49,7 +49,10 @@ A campus-based marketplace where students can buy and sell products within their
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=dark)
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=tokyonight" height="165" />
+</p>
 ---
 
 ## 🤝 Connect With Me
@@ -59,5 +62,6 @@ A campus-based marketplace where students can buy and sell products within their
 - 🐙 [GitHub](https://github.com/sandhya-konanki)
 
 ---
+
 
 ⭐ Thanks for visiting my profile!
