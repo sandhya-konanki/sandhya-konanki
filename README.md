@@ -1,9 +1,14 @@
-## 📊 GitHub Statistics
+# Hi, I'm Sandhya Konanki 👋
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=tokyonight" height="165" />
-</p>
+### Full Stack Developer | Python | Django | React | JavaScript | SQL
+
+M.Sc. Computer Science graduate passionate about building practical web applications and solving real-world problems through technology.
+
+- 🎓 M.Sc. Computer Science – Andhra University (2025)
+- 💻 Interested in Full Stack Development and Web Technologies
+- 🌱 Continuously learning and improving my development skills
+- 🚀 Currently showcasing my project: **CampusMart**
+
 ---
 
 ## 🛠️ Technical Skills
@@ -17,13 +22,14 @@
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 🛒 CampusMart – Student Marketplace
 
 A campus-based marketplace where students can buy and sell products within their college community.
 
 **Key Features:**
+
 - Student and Seller role-based access
 - Product listings and category management
 - Shopping cart and checkout
@@ -35,33 +41,33 @@ A campus-based marketplace where students can buy and sell products within their
 - 🔗 [GitHub Repository](https://github.com/sandhya-konanki/CampusMart)
 - 🌐 [Live Demo](https://campus-mart-umber.vercel.app/)
 
+### 📰 News Reader
+
+A web application project for reading news.
+
+- 🔗 [GitHub Repository](https://github.com/sandhya-konanki/newsreader-full)
+
 ---
 
 ## 🎓 Education
 
-- **M.Sc. Computer Science** – Andhra University (2025)
-- **B.Sc. Computer Science – Cloud Computing** – Government College for Women (A), Guntur (2023)
+- **M.Sc. Computer Science** – Andhra University (2025) | CGPA: 8.64
+- **B.Sc. Computer Science – Cloud Computing** – Government College for Women (A), Guntur (2023) | CGPA: 7.9
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=dark)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=sandhya-konanki\&show_icons=true\&theme=tokyonight)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki\&layout=compact\&theme=tokyonight)" height="165" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=dark)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=tokyonight" height="165" />
-</p>
 ---
 
 ## 🤝 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/konanki-sandhya-b71381405/)
-- 📧 [Email](mailto:konankisandhya2003@gmail.com)
+- 📧 [Email](mailto\:konankisandhya2003@gmail.com)
 - 🐙 [GitHub](https://github.com/sandhya-konanki)
 
 ---
-
 
 ⭐ Thanks for visiting my profile!
