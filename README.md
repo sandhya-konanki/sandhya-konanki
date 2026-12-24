@@ -1,24 +1,51 @@
-# Hi, I'm Sandhya Konanki 👋
+ <div align="center">
 
-### Full Stack Developer | Python | Django | React | JavaScript | SQL
+# 👋 Hi, I'm Sandhya Konanki
 
-M.Sc. Computer Science graduate passionate about building practical web applications and solving real-world problems through technology.
+### 💻 Full Stack Developer
 
-- 🎓 M.Sc. Computer Science – Andhra University (2025)
-- 💻 Interested in Full Stack Development and Web Technologies
-- 🌱 Continuously learning and improving my development skills
-- 🚀 Currently showcasing my project: **CampusMart**
+**Python | Django | React | JavaScript | SQL**
+
+Building practical web applications and learning by creating real-world projects.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/konanki-sandhya-b71381405/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/sandhya-konanki)
+
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## 👩‍💻 About Me
 
-- **Languages:** Python, JavaScript, SQL
-- **Frontend:** HTML, CSS, React.js
-- **Backend:** Python, Django, Django REST Framework
-- **Database:** SQLite, PostgreSQL
-- **Tools:** Git, GitHub, Postman, VS Code
-- **Cloud:** AWS (EC2 basics)
+- 🎓 M.Sc. Computer Science graduate from Andhra University.
+- 🚀 Interested in Full Stack Development.
+- 🌱 Currently improving my Python, Django and React skills.
+- 💡 Enjoy building practical applications and solving problems.
+- 🛒 Creator of **CampusMart – Student Marketplace**.
+
+---
+
+## ⚡ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Backend and Tools**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ---
 
@@ -26,10 +53,9 @@ M.Sc. Computer Science graduate passionate about building practical web applicat
 
 ### 🛒 CampusMart – Student Marketplace
 
-A campus-based marketplace where students can buy and sell products within their college community.
+A campus-based marketplace that allows students to buy and sell products within their college community.
 
-**Key Features:**
-
+**Features**
 - Student and Seller role-based access
 - Product listings and category management
 - Shopping cart and checkout
@@ -38,14 +64,13 @@ A campus-based marketplace where students can buy and sell products within their
 
 **Tech Stack:** React.js, JavaScript, Python, Django REST Framework, SQLite
 
-- 🔗 [GitHub Repository](https://github.com/sandhya-konanki/CampusMart)
-- 🌐 [Live Demo](https://campus-mart-umber.vercel.app/)
+🔗 [View Source Code](https://github.com/sandhya-konanki/CampusMart) | 🌐 [Live Demo](https://campus-mart-umber.vercel.app/)
 
 ### 📰 News Reader
 
-A web application project for reading news.
+A web application for reading news.
 
-- 🔗 [GitHub Repository](https://github.com/sandhya-konanki/newsreader-full)
+🔗 [View Source Code](https://github.com/sandhya-konanki/newsreader-full)
 
 ---
 
@@ -56,18 +81,26 @@ A web application project for reading news.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=sandhya-konanki\&show_icons=true\&theme=tokyonight)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki\&layout=compact\&theme=tokyonight)" height="165" /> \</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/konanki-sandhya-b71381405/)
-- 📧 [Email](mailto\:konankisandhya2003@gmail.com)
+- 📧 [Email](mailto:konankisandhya2003@gmail.com)
 - 🐙 [GitHub](https://github.com/sandhya-konanki)
 
----
+<div align="center">
 
-⭐ Thanks for visiting my profile!
+⭐ **Thanks for visiting my profile!**
+
+</div>
