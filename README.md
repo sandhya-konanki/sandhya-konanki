@@ -1,14 +1,9 @@
-# Hi, I'm Sandhya Konanki 👋
+## 📊 GitHub Statistics
 
-### Full Stack Developer | Python | Django | React | JavaScript | SQL
-
-M.Sc. Computer Science graduate passionate about building practical web applications and solving real-world problems through technology.
-
-- 🎓 M.Sc. Computer Science – Andhra University (2025)
-- 💻 Interested in Full Stack Development and Web Technologies
-- 🌱 Continuously learning and improving my development skills
-- 🚀 Currently showcasing my project: **CampusMart**
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sandhya-konanki&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-konanki&layout=compact&theme=tokyonight" height="165" />
+</p>
 ---
 
 ## 🛠️ Technical Skills
